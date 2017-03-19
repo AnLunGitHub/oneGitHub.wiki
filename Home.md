@@ -1,2 +1,1 @@
-Welcome to the oneGitHub wiki!
-这里是wiki这里是wiki
+这里是第一个配置好的测试
